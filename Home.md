@@ -1,1 +1,2 @@
-Welcome to the shoplinewilliam.github.io wiki!
+學習程式的筆記、心得。
+
